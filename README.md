@@ -14,12 +14,13 @@
 | 群友 | 链接 | 简介 | 类别 |
 | --- | --- | --- | --- |
 | soulomoon | [mlf-lang/mlf](https://github.com/mlf-lang/mlf) | 自举的 MLF 原生语言编译器（图形化二阶多态 / eMLF → xMLF → LLVM），含 C11 运行时与 mlfpkg 包管理器 | 编程语言 / 编译器 |
+| nameoverflow | [sidra-lang/sidra.sdr](https://github.com/sidra-lang/sidra.sdr) | 自举原生编译语言，代数效应、Perceus 无 GC 内存管理、内置 Z3 形式化验证，支持原生 LLVM / WasmGC 多后端，零依赖单二进制交付 | 编程语言 / 编译器 |
 
 ## 文章、视频与社交动态
 
 | 群友 | 平台 | 链接 | 简介 |
 | --- | --- | --- | --- |
-| _待补充_ | — | 提 PR 或 Issue 添加你的文章 / 视频 / 帖子链接 | — |
+| nameoverflow | X | [@nameoverflow_](https://x.com/nameoverflow_) | 记录 Sidra 编译器与纯 Sidra 原生生态（Carafe UI、Tamp、Zoetrope 等）的 Build in Public 进展 |
 
 ## 收录说明
 
