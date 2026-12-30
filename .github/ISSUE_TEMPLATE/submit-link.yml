@@ -1,0 +1,42 @@
+name: 提交群友链接
+description: 提交一个希望收录到汇总列表的项目、文章、视频或动态链接
+title: "[Link] "
+labels: ["link"]
+body:
+  - type: input
+    id: author
+    attributes:
+      label: 群昵称 / 称呼
+      placeholder: 例如：soulomoon
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 分类
+      options:
+        - 开源项目 / GitHub 仓库
+        - 文章 / 博客
+        - 视频 / 直播
+        - 社交动态（X / 知乎 / 掘金 / 其他）
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 链接
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: summary
+    attributes:
+      label: 一句话简介
+      placeholder: 简单介绍这个项目或内容
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: 备注（可选）
+      placeholder: 例如：希望怎么帮点（Star / 点赞 / 转发 / 提建议）
