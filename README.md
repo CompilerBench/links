@@ -13,7 +13,7 @@
 
 | 群友 | 链接 | 简介 | 类别 |
 | --- | --- | --- | --- |
-| _待补充_ | — | 提 PR 或 Issue 添加你的项目链接 | — |
+| soulomoon | [mlf-lang/mlf](https://github.com/mlf-lang/mlf) | 自举的 MLF 原生语言编译器（图形化二阶多态 / eMLF → xMLF → LLVM），含 C11 运行时与 mlfpkg 包管理器 | 编程语言 / 编译器 |
 
 ## 文章、视频与社交动态
 
