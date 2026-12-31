@@ -1,42 +1,42 @@
-name: 提交群友链接
-description: 提交一个希望收录到汇总列表的项目、文章、视频或动态链接
+name: 提交群友链接 / Submit a Link
+description: 提交一个希望收录到汇总列表的项目、文章、视频或动态链接 / Submit a project, article, video, or social link to the community list
 title: "[Link] "
 labels: ["link"]
 body:
   - type: input
     id: author
     attributes:
-      label: 群昵称 / 称呼
-      placeholder: 例如：soulomoon
+      label: 群昵称 / 称呼 (Name / Handle)
+      placeholder: 例如 / e.g. soulomoon
     validations:
       required: true
   - type: dropdown
     id: category
     attributes:
-      label: 分类
+      label: 分类 / Category
       options:
-        - 开源项目 / GitHub 仓库
-        - 文章 / 博客
-        - 视频 / 直播
-        - 社交动态（X / 知乎 / 掘金 / 其他）
+        - 开源项目 / GitHub 仓库 (Open-Source Project / Repo)
+        - 文章 / 博客 (Article / Blog)
+        - 视频 / 直播 (Video / Stream)
+        - 社交动态 (Social Post — X / Zhihu / Juejin / Other)
     validations:
       required: true
   - type: input
     id: url
     attributes:
-      label: 链接
+      label: 链接 / URL
       placeholder: https://...
     validations:
       required: true
   - type: input
     id: summary
     attributes:
-      label: 一句话简介
-      placeholder: 简单介绍这个项目或内容
+      label: 一句话简介 / Short Description
+      placeholder: 简单介绍这个项目或内容 / Brief summary (Chinese, English, or bilingual)
     validations:
       required: true
   - type: textarea
     id: note
     attributes:
-      label: 备注（可选）
-      placeholder: 例如：希望怎么帮点（Star / 点赞 / 转发 / 提建议）
+      label: 备注（可选）/ Notes (Optional)
+      placeholder: 例如：希望怎么帮点（Star / 点赞 / 转发 / 提建议） / e.g. Star, like, repost, or feedback
